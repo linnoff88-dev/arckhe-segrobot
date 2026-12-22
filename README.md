@@ -1,25 +1,25 @@
-[![arckhe-segrobot — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-segrobot/)
-
 # arckhe-segrobot — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-segrobot](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-segrobot/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-segrobot/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-segrobot/](https://linnoff88-dev.github.io/arckhe-segrobot/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `curso`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N11)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-segrobot/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-segrobot)
+Outros projetos do núcleo **N11** — Robótica e IA embarcada (MOSTRATEC, gêmeos, hardware aberto):
+
+- [monitoramento-de-video](https://linnoff88-dev.github.io/arckhe-monitoramento-de-video/guia/)
+- [robo-que-conversa](https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/)
+- [robot](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-segrobot](https://github.com/linnoff88-dev/arckhe-segrobot)
+ARCKHÉ AI · [arckhe-segrobot](https://github.com/linnoff88-dev/arckhe-segrobot)
